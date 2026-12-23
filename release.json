@@ -31,5 +31,11 @@
       "fonts/nunito-sans-latin-ext-wght-normal.woff2"
     ]
   },
-  "key": "pub:sha2-256:p5okwv2fjqyotpzmjxpzpf7q6w7vwwaxcn7go34xm65yzpc7whtq"
+  "key": "pub:sha2-256:p5okwv2fjqyotpzmjxpzpf7q6w7vwwaxcn7go34xm65yzpc7whtq",
+  "keys": {
+    "schryer": [
+      "pub:sha2-256:p5okwv2fjqyotpzmjxpzpf7q6w7vwwaxcn7go34xm65yzpc7whtq",
+      "pub:sha2-384:sw2ltjazw5mfzpmp2zawc5wm5zxxwsz2xi5ezfm77kapfjjh3mlafaqnvyvukywlfrhlxoweoegge"
+    ]
+  }
 }
