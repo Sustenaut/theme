@@ -2,7 +2,7 @@
   "claims": {
     "identity": {
       "class": "archival",
-      "content": "theme 0.1.0 is released as v0.1.0 from commit 56745623ac344fbc57334ef82dfbc5139631c6d0.",
+      "content": "theme 0.1.1 is released as v0.1.1 from commit e541ed5eb11e8009afdd33f275438bdc3b666c8b.",
       "data": {
         "columns": [
           {
@@ -27,25 +27,25 @@
         "rows": [
           [
             "theme",
-            "0.1.0",
+            "0.1.1",
             "",
             "",
-            "v0.1.0",
-            "56745623ac344fbc57334ef82dfbc5139631c6d0"
+            "v0.1.1",
+            "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
           ]
         ]
       },
-      "scope": "the published release v0.1.0 of theme",
+      "scope": "the published release v0.1.1 of theme",
       "sources": [
         {
           "ref": "theme",
-          "revision": "56745623ac344fbc57334ef82dfbc5139631c6d0"
+          "revision": "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
         }
       ]
     },
     "release": {
       "class": "archival",
-      "content": "theme 0.1.0 was released on 2026-11-05 from commit 56745623ac344fbc57334ef82dfbc5139631c6d0 with these changes.",
+      "content": "theme 0.1.1 was released on 2026-12-25 from commit e541ed5eb11e8009afdd33f275438bdc3b666c8b with these changes.",
       "data": {
         "columns": [
           {
@@ -57,36 +57,146 @@
         ],
         "rows": [
           [
-            "added",
-            "base.css: optional element defaults (page colours, text font, links) in plain CSS"
+            "internal",
+            "The tests are Gherkin scenarios, run by cucumber-js (and c8 for coverage); no change to the package itself"
           ],
           [
-            "added",
-            "fonts.css and fonts/: Nunito and Nunito Sans, variable weight, Latin and Latin Extended, under the SIL Open Font License"
+            "internal",
+            "pubkit is now pubrules: the repository runs on pubrules 0.43.0 (pubrules.json, ./pubrules, the managed workflows and test pins)"
           ],
           [
-            "added",
-            "theme.css: Sustenaut's design tokens as a Tailwind 4 @theme (colours, fonts, radii, a panel shadow), with dark mode under the same names"
+            "internal",
+            "The suite's scenarios are Given/When/Then on pubtest's steps"
           ],
           [
-            "added",
-            "tokens.css: the same tokens as plain custom properties, for a page with no build step"
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Move the minimatch override to 11.0.10 for GHSA-3924-r96c-gp9w; minimatch comes only through dev dependencies, so the theme itself is unchanged"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "security",
+            "Raise locked dependencies to the fleet's advisory floors"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
+          ],
+          [
+            "internal",
+            "Update npm packages within their ranges"
           ]
         ]
       },
       "depends": [
         "#identity"
       ],
-      "scope": "the published release v0.1.0 of theme",
+      "scope": "the published release v0.1.1 of theme",
       "sources": [
         {
           "ref": "theme",
-          "revision": "56745623ac344fbc57334ef82dfbc5139631c6d0"
+          "revision": "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
+        }
+      ]
+    },
+    "security": {
+      "class": "archival",
+      "content": "theme 0.1.1 passed these security checks before release on 2026-12-25.",
+      "data": {
+        "columns": [
+          {
+            "name": "kind"
+          },
+          {
+            "name": "name"
+          },
+          {
+            "name": "command"
+          },
+          {
+            "name": "tool"
+          },
+          {
+            "name": "result"
+          }
+        ],
+        "rows": [
+          [
+            "approval",
+            "approved_by",
+            "",
+            "",
+            "schryer"
+          ],
+          [
+            "approval",
+            "approval",
+            "",
+            "",
+            "https://github.com/Sustenaut/release-controlplane/actions/runs/51759848916"
+          ],
+          [
+            "approval",
+            "approved_plan",
+            "",
+            "",
+            "d52e9aae07ebe7de9133926905bc3ec49b9c0b6ab19d560ffad775e85dadb242"
+          ],
+          [
+            "approval",
+            "approved_sha",
+            "",
+            "",
+            "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
+          ],
+          [
+            "approval",
+            "cut_sha",
+            "",
+            "",
+            "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
+          ]
+        ]
+      },
+      "depends": [
+        "#identity"
+      ],
+      "scope": "the published release v0.1.1 of theme",
+      "sources": [
+        {
+          "ref": "theme",
+          "revision": "e541ed5eb11e8009afdd33f275438bdc3b666c8b"
         }
       ]
     }
   },
-  "created": "2026-11-05T00:00:00Z",
+  "created": "2026-12-25T00:00:00Z",
   "sections": [
     {
       "heading": "Identity",
@@ -101,6 +211,14 @@
       "items": [
         {
           "ref": "#release"
+        }
+      ]
+    },
+    {
+      "heading": "Security",
+      "items": [
+        {
+          "ref": "#security"
         }
       ]
     }
