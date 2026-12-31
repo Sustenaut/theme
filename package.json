@@ -1,6 +1,6 @@
 {
   "name": "@sustenaut/theme",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Sustenaut's design tokens and fonts: a Tailwind 4 theme, the same tokens as plain CSS, and Nunito and Nunito Sans.",
   "license": "Apache-2.0",
   "type": "module",
